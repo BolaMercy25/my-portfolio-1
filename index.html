@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mercy Opayinka | Executive Portfolio</title>
+  <title>Mercy Opayinka | Health Data &amp; Social Impact</title>
 
   <!-- Tailwind CSS CDN for rapid, responsive styling -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -95,7 +95,7 @@
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
           <a href="#about" class="text-cream/85 hover:text-champagne-soft transition">About Me</a>
           <a href="#projects" class="text-cream/85 hover:text-champagne-soft transition">Projects</a>
-          <a href="#conferences" class="text-cream/85 hover:text-champagne-soft transition">Conferences</a>
+          <a href="#conferences" class="text-cream/85 hover:text-champagne-soft transition">Professional Development</a>
           <a href="#certifications" class="text-cream/85 hover:text-champagne-soft transition">Certifications</a>
           <a href="#contact" class="px-4 py-2 rounded-xl bg-burgundy hover:bg-burgundy-light text-white border border-champagne/30 transition shadow-sm">
             Contact
@@ -115,14 +115,14 @@
     <div id="mobile-menu" class="hidden md:hidden bg-chocolate border-t border-chocolate-medium/40 px-4 pt-3 pb-5 space-y-2">
       <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-cream/90 hover:bg-chocolate-medium/50">About Me</a>
       <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-lg text-cream/90 hover:bg-chocolate-medium/50">Projects</a>
-      <a href="#conferences" class="mobile-link block px-3 py-2.5 rounded-lg text-cream/90 hover:bg-chocolate-medium/50">Conferences Attended</a>
+      <a href="#conferences" class="mobile-link block px-3 py-2.5 rounded-lg text-cream/90 hover:bg-chocolate-medium/50">Professional Development</a>
       <a href="#certifications" class="mobile-link block px-3 py-2.5 rounded-lg text-cream/90 hover:bg-chocolate-medium/50">Certifications</a>
       <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg bg-burgundy text-white font-medium text-center mt-2">Get in Touch</a>
     </div>
   </header>
 
   <!-- ===================================================================== -->
-  <!-- 2. HERO & ABOUT ME SECTION (WITH INTERACTIVE PHOTO UPLOAD)            -->
+  <!-- 2. HERO & ABOUT ME SECTION                                            -->
   <!-- ===================================================================== -->
   <section id="about" class="relative overflow-hidden bg-gradient-to-br from-chocolate-deep via-chocolate to-burgundy-dark text-cream py-16 sm:py-24">
     <!-- Subtle decorative background glow -->
@@ -132,57 +132,16 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-        <!-- Left Column: Profile Photo Frame -->
+        <!-- Left Column: Permanent Profile Photo -->
         <div class="lg:col-span-5 flex flex-col items-center">
-          <div class="relative group w-64 h-64 sm:w-72 sm:h-72 rounded-3xl p-2 bg-gradient-to-tr from-champagne/60 via-burgundy-light to-chocolate-medium shadow-2xl">
-            <div class="w-full h-full rounded-2xl overflow-hidden bg-chocolate-deep relative flex items-center justify-center">
-              <!--
-                ========================================================================
-                HOW TO SET YOUR PERMANENT PHOTO BEFORE UPLOADING TO VERCEL:
-                1. Put your photo file (e.g., "profile.jpg") in the SAME folder as this
-                   index.html file.
-                2. Replace the src="..." URL below with: src="profile.jpg"
-                3. You can also click "Upload Photo" on the live page to preview it!
-                ========================================================================
-              -->
+          <div class="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl p-2 bg-gradient-to-tr from-champagne/60 via-burgundy-light to-chocolate-medium shadow-2xl">
+            <div class="w-full h-full rounded-2xl overflow-hidden bg-chocolate-deep">
               <img
-                id="profile-preview"
-                src="Opayinka_Mercy.jpg"
+                src="DSC_0656 copy.jpg"
                 alt="Mercy Opayinka Portrait"
-                onerror="this.src='https://placehold.co/600x600/3B231A/EAD7B7?text=Your+Photo'"
-                class="w-full h-full object-cover transition duration-300 group-hover:scale-105"
+                class="w-full h-full object-cover"
               />
-
-              <!-- Overlay trigger for quick photo preview -->
-              <label
-                for="photo-upload-input"
-                class="cursor-pointer absolute inset-0 bg-chocolate-deep/65 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-center p-4"
-              >
-                <svg class="w-8 h-8 text-champagne-soft mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-                <span class="text-sm font-medium text-white">Change / Preview Photo</span>
-                <span class="text-xs text-champagne-soft/80 mt-1">JPG, PNG, or WEBP</span>
-              </label>
             </div>
-          </div>
-
-          <!-- Hidden File Input & Visible Upload Button -->
-          <input type="file" id="photo-upload-input" accept="image/*" class="hidden" />
-          <div class="mt-4 flex flex-col items-center">
-            <label
-              for="photo-upload-input"
-              class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-champagne-soft text-xs font-medium border border-champagne/30 transition"
-            >
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
-              </svg>
-              <span>Upload Picture Preview</span>
-            </label>
-            <p id="photo-helper-note" class="text-[11px] text-cream/60 mt-1.5 text-center max-w-xs">
-              Preview your headshot here. Remember to link <code class="text-champagne-soft">profile.jpg</code> in code before deploying to Vercel.
-            </p>
           </div>
         </div>
 
@@ -195,30 +154,30 @@
 
           <!-- EDITABLE: Name & Headline -->
           <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
-            Mercy Opayinka
+            Mercy Opayinka Oluwafunmilayo
           </h1>
           <p class="mt-3 text-lg sm:text-xl text-champagne-soft font-medium">
-            Program Coordinator, Monitoring &amp; Evaluation Lead &amp; Emerging Researcher
+            Health Data <span aria-hidden="true">|</span> Research <span aria-hidden="true">|</span> Gender &amp; Social Impact
           </p>
 
           <!-- EDITABLE: Personal Bio Paragraph -->
           <p class="mt-5 text-cream/85 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            Detail-oriented program coordinator and research-driven professional experienced in multi-phase educational outreach, structured Monitoring &amp; Evaluation (M&amp;E), stakeholder engagement, and data reconciliation. Dedicated to translating field evidence into measurable community and public health impact.
+            I am a data professional and community development practitioner passionate about using data, research and technology to address real-world challenges. My interests centre on health data science, particularly women's health, alongside gender equality and evidence-driven social impact.
           </p>
 
-          <!-- Key Impact Metrics Row -->
+          <!-- Areas of focus -->
           <div class="mt-8 grid grid-cols-3 gap-3 sm:gap-5 max-w-xl mx-auto lg:mx-0">
             <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4 text-center lg:text-left">
-              <div class="font-serif text-2xl sm:text-3xl font-bold text-champagne-soft">76+</div>
-              <div class="text-xs sm:text-sm text-cream/75 mt-1">Schools Reached</div>
+              <div class="font-serif text-lg sm:text-xl font-bold text-champagne-soft">Health Data</div>
+              <div class="text-xs sm:text-sm text-cream/75 mt-1">Women's Health</div>
             </div>
             <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4 text-center lg:text-left">
-              <div class="font-serif text-2xl sm:text-3xl font-bold text-champagne-soft">M&amp;E</div>
-              <div class="text-xs sm:text-sm text-cream/75 mt-1">Data &amp; Reporting</div>
+              <div class="font-serif text-lg sm:text-xl font-bold text-champagne-soft">Research</div>
+              <div class="text-xs sm:text-sm text-cream/75 mt-1">Evidence &amp; Insight</div>
             </div>
             <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4 text-center lg:text-left">
-              <div class="font-serif text-2xl sm:text-3xl font-bold text-champagne-soft">Research</div>
-              <div class="text-xs sm:text-sm text-cream/75 mt-1">Health &amp; Policy</div>
+              <div class="font-serif text-lg sm:text-xl font-bold text-champagne-soft">Community</div>
+              <div class="text-xs sm:text-sm text-cream/75 mt-1">Gender &amp; Social Impact</div>
             </div>
           </div>
 
@@ -238,181 +197,304 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 3. PROJECTS SECTION                                                   -->
+  <!-- 3. ABOUT ME: BACKGROUND, RESEARCH & COMMUNITY                         -->
   <!-- ===================================================================== -->
-  <section id="projects" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
-      <div>
-        <span class="text-xs font-bold uppercase tracking-widest text-burgundy">Portfolio Work</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-chocolate-deep mt-1">Featured Projects</h2>
-        <div class="gold-divider mt-3"></div>
+  <section class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+      <div class="lg:col-span-7">
+        <span class="text-xs font-bold uppercase tracking-widest text-burgundy">My journey</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-chocolate-deep mt-1">Data with purpose</h2>
+        <div class="gold-divider mt-3 mb-7"></div>
+
+        <div class="space-y-5 text-sm sm:text-base text-chocolate/85 leading-relaxed">
+          <p>
+            I am <strong class="text-chocolate-deep">Mercy Opayinka Oluwafunmilayo</strong>, a data professional, community development practitioner and gender rights advocate from Nigeria. I hold a Bachelor of Engineering in Information and Communication Engineering from the Federal University of Technology, Akure, and I am currently pursuing a Master of Science in Data and Information Science at the Federal University Oye-Ekiti.
+          </p>
+          <p>
+            My journey into data science began with an interest in understanding how information can be transformed into meaningful insights. Through my experience at the International Centre for Applied Mathematical Modelling and Data Analytics (ICAMMDA), I developed practical skills in R programming, data cleaning, statistical analysis, exploratory data analysis and data visualisation. I have applied these skills to projects involving healthcare data, cervical cancer risk modelling and financial fraud detection.
+          </p>
+          <p>
+            My growing specialisation is <strong class="text-chocolate-deep">Health Data Science, with a particular interest in women's health</strong>. I am interested in using data and statistical methods to investigate health challenges affecting women and girls, understand the factors influencing health outcomes, and generate evidence that can support healthcare professionals, researchers and policymakers. My research interests include cervical cancer, women's mental health, gender-based violence and health inequalities.
+          </p>
+          <p>
+            Beyond data and research, I am passionate about gender equality, human rights and community development. Through initiatives such as Girls Lead Safe Space (GLSS), Digital Literacy for All (DL4ALL) and community-based EndFGM interventions, I have contributed to programmes focused on empowering adolescent girls, promoting digital inclusion, developing leadership capacities and raising awareness of issues affecting women and girls.
+          </p>
+          <p>
+            My involvement in research and policy initiatives, including The Refugee Archive and the Human Rights Research Center, has further strengthened my interest in using evidence, research and communication to address social challenges.
+          </p>
+          <p>
+            I believe that data should go beyond numbers, charts and reports. It should help us understand people's experiences, identify gaps, challenge assumptions and inform better decisions.
+          </p>
+        </div>
       </div>
-      <p class="text-sm text-chocolate-light mt-4 sm:mt-0 max-w-md">
-        Selected initiatives showcasing field coordination, structured monitoring &amp; evaluation, and research synthesis.
-      </p>
-    </div>
 
-    <!-- Projects Grid (Add or duplicate <article> blocks below to add more projects) -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-
-      <!-- PROJECT CARD 1 -->
-      <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden flex flex-col justify-between hover-lift">
-        <div>
-          <!-- Top Accent Bar -->
-          <div class="h-2 bg-gradient-to-r from-burgundy to-chocolate"></div>
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between text-xs font-semibold text-burgundy mb-3">
-              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint">Program Coordination &amp; M&amp;E</span>
-              <span class="text-chocolate-light">2025 – 2026</span>
+      <aside class="lg:col-span-5">
+        <div class="rounded-3xl bg-burgundy-tint border border-cream-border p-6 sm:p-8">
+          <h3 class="font-serif text-2xl font-bold text-chocolate-deep">At a glance</h3>
+          <div class="gold-divider mt-3 mb-6"></div>
+          <dl class="space-y-5">
+            <div>
+              <dt class="text-xs font-bold uppercase tracking-widest text-burgundy">My background</dt>
+              <dd class="mt-1 text-sm text-chocolate/85 leading-relaxed">Engineering graduate pursuing postgraduate training in Data and Information Science.</dd>
             </div>
-            <h3 class="font-serif text-xl font-bold text-chocolate-deep leading-snug">
-              NISD LSS Multi-Phase School Outreach &amp; M&amp;E
-            </h3>
-            <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">
-              Coordinated multi-phase program implementation across 76+ secondary schools in Ekiti State. Managed attendance tracking, data reconciliation, stakeholder communication, and phase-by-phase M&amp;E reporting.
-            </p>
-          </div>
-        </div>
-        <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-cream-border/60 flex flex-wrap gap-2">
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">76+ Schools</span>
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Data Reconciliation</span>
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Reporting</span>
-        </div>
-      </article>
-
-      <!-- PROJECT CARD 2 -->
-      <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden flex flex-col justify-between hover-lift">
-        <div>
-          <div class="h-2 bg-gradient-to-r from-chocolate to-burgundy"></div>
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between text-xs font-semibold text-burgundy mb-3">
-              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint">Research &amp; Policy</span>
-              <span class="text-chocolate-light">2026</span>
+            <div>
+              <dt class="text-xs font-bold uppercase tracking-widest text-burgundy">What I do</dt>
+              <dd class="mt-1 text-sm text-chocolate/85 leading-relaxed">Data analysis, statistical research, healthcare data exploration and community development.</dd>
             </div>
-            <h3 class="font-serif text-xl font-bold text-chocolate-deep leading-snug">
-              WEALTH Research &amp; Evidence Synthesis Initiative
-            </h3>
-            <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">
-              Engaged in structured pre-conference research methodologies and thematic analysis exploring health equity, leadership, and sustainable development frameworks for community-level intervention.
-            </p>
-          </div>
-        </div>
-        <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-cream-border/60 flex flex-wrap gap-2">
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Research Design</span>
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Health Equity</span>
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Analysis</span>
-        </div>
-      </article>
-
-      <!-- PROJECT CARD 3 (Editable Template Slot) -->
-      <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden flex flex-col justify-between hover-lift">
-        <div>
-          <div class="h-2 bg-gradient-to-r from-burgundy-light to-champagne"></div>
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between text-xs font-semibold text-burgundy mb-3">
-              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint">Operations &amp; Compliance</span>
-              <span class="text-chocolate-light">2025</span>
+            <div>
+              <dt class="text-xs font-bold uppercase tracking-widest text-burgundy">What drives me</dt>
+              <dd class="mt-1 text-sm text-chocolate/85 leading-relaxed">Using evidence and technology to address challenges affecting women and girls.</dd>
             </div>
-            <h3 class="font-serif text-xl font-bold text-chocolate-deep leading-snug">
-              Client Advisory &amp; Financial Protection Framework
-            </h3>
-            <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">
-              Applied regulatory compliance standards and structured needs-assessment workflows to deliver tailored risk-protection guidance and transparent client documentation.
-            </p>
-          </div>
+            <div>
+              <dt class="text-xs font-bold uppercase tracking-widest text-burgundy">Where I am going</dt>
+              <dd class="mt-1 text-sm text-chocolate/85 leading-relaxed">Health Data Science, women's health research and evidence-informed policy.</dd>
+            </div>
+          </dl>
         </div>
-        <div class="px-6 sm:p-7 pb-6 pt-3 border-t border-cream-border/60 flex flex-wrap gap-2">
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Compliance</span>
-          <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-cream text-chocolate">Stakeholder Advisory</span>
-        </div>
-      </article>
-
+        <p class="mt-6 px-2 font-serif text-lg sm:text-xl italic text-chocolate-deep leading-relaxed">
+          My goal is to work at the intersection of data science, women's health research and social impact, contributing to evidence-driven solutions that improve health outcomes and create meaningful opportunities for women and communities.
+        </p>
+      </aside>
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 4. CONFERENCES ATTENDED SECTION                                       -->
+  <!-- 4. PROJECTS SECTION                                                   -->
+  <!-- ===================================================================== -->
+  <section id="projects" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="mb-12">
+      <span class="text-xs font-bold uppercase tracking-widest text-burgundy">Portfolio Work</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-chocolate-deep mt-1">Featured Projects</h2>
+      <div class="gold-divider mt-3"></div>
+      <p class="text-sm text-chocolate-light mt-4 max-w-2xl">
+        My projects bring together data analysis, health research, technology and community engagement to explore real-world challenges and practical solutions.
+      </p>
+    </div>
+
+    <div class="space-y-12">
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-chocolate-deep mb-5">Featured technical projects</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden flex flex-col justify-between hover-lift">
+            <div>
+              <div class="h-2 bg-gradient-to-r from-burgundy to-chocolate"></div>
+              <div class="p-6 sm:p-7">
+                <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Health Data Science · Women's Health</span>
+                <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Cervical Cancer Risk Modelling and Data Analysis</h4>
+                <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Analysed more than 850 records, prepared the data, explored patterns and applied binomial logistic regression to examine factors associated with biopsy outcomes. Built a multi-panel dashboard to communicate findings.</p>
+                <p class="mt-3 text-xs text-chocolate-light"><strong>Tools:</strong> R, dplyr, ggplot2, flexdashboard, logistic regression</p>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-cream-border/60">
+              <a href="https://www.rpubs.com/mercy54/1410983" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                View project on RPubs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-chocolate to-burgundy"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Healthcare Analytics · Data Cleaning</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Central Hospital Healthcare Data Analysis</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Explored a 454-record healthcare dataset, assessed missing values, duplicates and potential outliers, and used visualisations to communicate data patterns.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Tools:</strong> R, tidyverse, dplyr, psych, ggplot2, gridExtra</p>
+              <a href="https://www.rpubs.com/mercy54/1306700" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                View project on RPubs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-burgundy-light to-champagne"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Health Data Analytics · Machine Learning</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Oral Cancer Data Exploration</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Explored an oral cancer dataset, examined relationships among variables and gained practical experience with correlation visualisation, survival analysis and random forest methods.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Tools:</strong> R, randomForest, survival, corrplot</p>
+              <a href="https://www.rpubs.com/mercy54/1306700" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                View project on RPubs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-chocolate to-burgundy"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Financial Analytics · Machine Learning</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Financial Fraud Detection</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Explored a synthetic Nigerian digital-payments dataset of approximately one million records and 38 variables, applying random forest methods to investigate suspicious transaction patterns.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Tools:</strong> R, randomForest</p>
+              <a href="https://www.rpubs.com/mercy54/1382066" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                View analysis on RPubs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-burgundy to-champagne"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Women's Mental Health · Research</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">WEALTH Fellowship Research Project</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Research focus on modelling how educational disruption and socioeconomic factors relate to depression among adolescent girls and young women in sub-Saharan Africa.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Focus:</strong> Mental health, education and socioeconomic factors</p>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-chocolate to-champagne"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Operations Analytics · Data Visualisation</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Animal Shelter Operations Analytics</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Analysed the Animal Shelter Intakes and Outcomes dataset from the City of Long Beach Animal Care Services to uncover operational trends, understand live-release performance and support data-driven decisions.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Format:</strong> R analysis report</p>
+              <a href="https://www.rpubs.com/mercy54/1380479" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                View R code on RPubs <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-chocolate-deep mb-5">Digital health and innovation</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-burgundy to-chocolate"></div>
+            <div class="p-6 sm:p-7">
+              <div class="flex flex-wrap gap-2 items-center">
+                <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Digital Health · Women's Health</span>
+                <span class="px-2.5 py-1 rounded-lg bg-champagne/20 text-xs font-semibold text-chocolate">Concept under development</span>
+              </div>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Cervicare: Cervical Cancer Information Platform</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">A proposed multilingual WhatsApp-based platform to share cervical cancer information, answer common questions, address misconceptions and guide women toward screening and care services. This is an innovation concept, not a deployed service.</p>
+              <p class="mt-3 text-xs text-chocolate-light"><strong>Focus:</strong> Accessible health education and screening information</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-chocolate-deep mb-5">Research, policy and community impact</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-burgundy to-chocolate"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Policy Research · Gender Equality</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Nigeria Female-Headed Household Policy Tracker</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">Research and policy work with The Refugee Archive focused on policies affecting female-headed households and displaced women, including research communication on NIN-BVN enforcement and financial exclusion.</p>
+              <a href="https://therefugeearchive.substack.com/s/policy-and-data" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                Explore policy and data work <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-chocolate to-champagne"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Girls' Empowerment · Community Engagement</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Girls Lead Safe Space (GLSS)</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">As Project Coordinator with IVLEAD, contributed to school-based leadership, confidence and life-skills activities. Outreach has reached over 600 girls, with sessions spanning menstrual health, digital safety and decision-making.</p>
+              <a href="https://glss.vercel.app/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-burgundy hover:text-burgundy-dark underline underline-offset-4">
+                Visit the GLSS project <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-burgundy-light to-chocolate"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Gender Rights · Public Health</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">EndFGM Community Advocacy</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">As a community facilitator with the BIGIF EndFGM Initiative, supported school-based peer education, awareness sessions and community outreach on FGM prevention, girls' rights and health consequences.</p>
+            </div>
+          </article>
+
+          <article class="bg-cream-card rounded-2xl border border-cream-border overflow-hidden hover-lift">
+            <div class="h-2 bg-gradient-to-r from-chocolate to-burgundy"></div>
+            <div class="p-6 sm:p-7">
+              <span class="px-2.5 py-1 rounded-lg bg-burgundy-tint text-xs font-semibold text-burgundy">Digital Inclusion · Youth Development</span>
+              <h4 class="font-serif text-xl font-bold text-chocolate-deep leading-snug mt-4">Digital Literacy for All (DL4ALL)</h4>
+              <p class="mt-3 text-sm text-chocolate/80 leading-relaxed">In national leadership roles as General Secretary and later Vice President, contributed to coordinating state teams, digital literacy outreach and practical learning in computer skills, productivity tools, coding and online safety.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. CONFERENCES ATTENDED SECTION                                       -->
   <!-- ===================================================================== -->
   <section id="conferences" class="py-16 sm:py-24 bg-chocolate-deep text-cream">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-12">
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-soft">Academic &amp; Professional Engagement</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Conferences Attended</h2>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Conferences, Workshops &amp; Professional Development</h2>
         <div class="gold-divider mt-3"></div>
+        <p class="mt-5 text-sm sm:text-base text-cream/80 leading-relaxed max-w-3xl">
+          I actively participate in conferences, workshops and professional learning programmes that strengthen my knowledge of data science, analytics, research and their practical applications. These experiences have provided opportunities to learn from experts, engage with emerging ideas, and connect with professionals across different fields.
+        </p>
       </div>
 
-      <!-- Vertical Timeline Container -->
-      <div class="relative border-l-2 border-burgundy-light/70 ml-3 sm:ml-6 space-y-8">
-
-        <!-- CONFERENCE ITEM 1 -->
-        <div class="relative pl-7 sm:pl-10">
-          <!-- Timeline Dot -->
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-champagne border-4 border-chocolate-deep"></span>
-
-          <div class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 sm:p-7 hover-lift">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-burgundy text-white border border-champagne/30">
-                September 2026
-              </span>
-              <span class="text-xs text-champagne-soft/80 font-medium">
-                Conference &amp; Pre-Conference Workshop
-              </span>
-            </div>
-            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-2">
-              WEALTH Conference 2026
-            </h3>
-            <p class="mt-2.5 text-sm sm:text-base text-cream/80 leading-relaxed">
-              Participated in plenary sessions, technical research panels, and intensive pre-conference capacity-building workshops focused on evidence-based leadership, research methodology, and collaborative program impact.
-            </p>
-          </div>
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-white mb-5">Selected Participation</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">AI &amp; Data Science</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">Data Science Nigeria (DSN) AI Bootcamp</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in a technical bootcamp focused on building knowledge and practical skills in artificial intelligence and data science.</p>
+          </article>
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">AI &amp; Machine Learning</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">IndabaX Nigeria</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in this gathering of the Nigerian AI and machine-learning community, engaging with developments and discussions in the field.</p>
+          </article>
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">Applied Mathematics &amp; Analytics</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">International Conference on Advances in Industrial and Applied Mathematics (ICAMMDA)</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in the conference and related workshop activities on applied mathematical modelling and analytics.</p>
+          </article>
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">Research School</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">4th ICAMMDA International School on Modelling and Data Analytics</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in the research school to deepen my understanding of modelling and data analytics.</p>
+          </article>
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">Data Communication</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">ISI Data Storytelling Conference</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in a learning event focused on communicating data insights effectively through storytelling.</p>
+          </article>
+          <article class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 hover-lift">
+            <span class="text-xs font-semibold uppercase tracking-wider text-champagne-soft">Historical Data Research</span>
+            <h4 class="font-serif text-lg font-bold text-white mt-2">IPUMS Historical Data Workshop</h4>
+            <p class="mt-2 text-sm text-cream/80 leading-relaxed">Participated in a workshop relating to the use and understanding of historical data resources for research.</p>
+          </article>
         </div>
-
-        <!-- CONFERENCE ITEM 2 (Editable Placeholder for Additional Conferences) -->
-        <div class="relative pl-7 sm:pl-10">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-burgundy-light border-4 border-chocolate-deep"></span>
-
-          <div class="rounded-2xl bg-chocolate/80 border border-chocolate-medium/60 p-6 sm:p-7 hover-lift">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-chocolate-medium text-champagne-soft">
-                2025
-              </span>
-              <span class="text-xs text-champagne-soft/80 font-medium">
-                Regional Stakeholder Forum
-              </span>
-            </div>
-            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-2">
-              Education &amp; Youth Development Stakeholders Symposium
-            </h3>
-            <p class="mt-2.5 text-sm sm:text-base text-cream/80 leading-relaxed">
-              Collaborated with school administrators, program coordinators, and monitoring leads to align field implementation metrics and strengthen youth life-skills delivery across participating schools.
-            </p>
-          </div>
-        </div>
-
+        <p class="mt-7 text-sm sm:text-base text-cream/80 leading-relaxed max-w-3xl">
+          These experiences continue to shape my approach to learning, research and the application of data-driven methods to real-world challenges.
+        </p>
       </div>
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 5. CERTIFICATIONS SECTION                                             -->
+  <!-- 6. CERTIFICATIONS SECTION                                             -->
   <!-- ===================================================================== -->
   <section id="certifications" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
     <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
       <div>
         <span class="text-xs font-bold uppercase tracking-widest text-burgundy">Credentials &amp; Training</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-chocolate-deep mt-1">Certifications</h2>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-chocolate-deep mt-1">Certifications &amp; Professional Training</h2>
         <div class="gold-divider mt-3"></div>
       </div>
       <p class="text-sm text-chocolate-light mt-4 sm:mt-0 max-w-md">
-        Verified professional certifications, research workshops, and regulatory assessments.
+        Selected professional training and certificates. More will be added over time.
       </p>
     </div>
 
-    <!-- Certifications Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-      <!-- CERTIFICATION 1 -->
-      <div class="bg-cream-card rounded-2xl border border-cream-border p-6 flex flex-col justify-between hover-lift">
+    <div class="max-w-md">
+      <article class="bg-cream-card rounded-2xl border border-cream-border p-6 flex flex-col justify-between hover-lift">
         <div>
           <div class="w-11 h-11 rounded-xl bg-burgundy-tint text-burgundy flex items-center justify-center mb-4">
             <!-- Ribbon / Certificate SVG Icon -->
@@ -432,64 +514,19 @@
           <span>Research &amp; Leadership</span>
           <span class="font-semibold text-burgundy">Verified</span>
         </div>
-      </div>
-
-      <!-- CERTIFICATION 2 -->
-      <div class="bg-cream-card rounded-2xl border border-cream-border p-6 flex flex-col justify-between hover-lift">
-        <div>
-          <div class="w-11 h-11 rounded-xl bg-burgundy-tint text-burgundy flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-            </svg>
-          </div>
-          <span class="text-xs font-semibold uppercase tracking-wider text-burgundy">2025</span>
-          <h3 class="font-serif text-lg font-bold text-chocolate-deep mt-1">
-            Life Insurance &amp; Regulatory Compliance Certification
-          </h3>
-          <p class="text-sm text-chocolate-light mt-2">
-            Professional Assessment &amp; Ethics Module
-          </p>
-        </div>
-        <div class="mt-5 pt-4 border-t border-cream-border/70 flex items-center justify-between text-xs text-chocolate/75">
-          <span>Compliance &amp; Advisory</span>
-          <span class="font-semibold text-burgundy">Completed</span>
-        </div>
-      </div>
-
-      <!-- CERTIFICATION 3 (Editable Slot for Additional Certificates) -->
-      <div class="bg-cream-card rounded-2xl border border-cream-border p-6 flex flex-col justify-between hover-lift">
-        <div>
-          <div class="w-11 h-11 rounded-xl bg-burgundy-tint text-burgundy flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
-          </div>
-          <span class="text-xs font-semibold uppercase tracking-wider text-burgundy">2025</span>
-          <h3 class="font-serif text-lg font-bold text-chocolate-deep mt-1">
-            Monitoring, Evaluation &amp; Data Reconciliation Training
-          </h3>
-          <p class="text-sm text-chocolate-light mt-2">
-            Program Operations &amp; Field Reporting
-          </p>
-        </div>
-        <div class="mt-5 pt-4 border-t border-cream-border/70 flex items-center justify-between text-xs text-chocolate/75">
-          <span>M&amp;E Systems</span>
-          <span class="font-semibold text-burgundy">Certified</span>
-        </div>
-      </div>
-
+      </article>
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 6. CONTACT & FOOTER SECTION                                           -->
+  <!-- 7. CONTACT & FOOTER SECTION                                           -->
   <!-- ===================================================================== -->
   <footer id="contact" class="bg-gradient-to-b from-burgundy-dark to-chocolate-deep text-cream pt-16 pb-10">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <span class="text-xs font-bold uppercase tracking-widest text-champagne-soft">Let's Collaborate</span>
       <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Get In Touch</h2>
       <p class="mt-3 text-cream/80 text-sm sm:text-base max-w-xl mx-auto">
-        Open to program coordination roles, monitoring &amp; evaluation consultancies, research fellowships, and speaking opportunities.
+        I welcome conversations about health data science, women's health research, gender equality and community development.
       </p>
 
       <!-- Contact Action Card -->
@@ -518,9 +555,8 @@
             <span id="copy-btn-label">Copy Email</span>
           </button>
 
-          <!-- EDITABLE: Replace href="#" with your LinkedIn Profile URL -->
           <a
-            href="https://www.linkedin.com"
+            href="https://www.linkedin.com/in/mercy-opayinka-0b5396248/"
             target="_blank"
             rel="noopener noreferrer"
             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium text-sm border border-white/15 transition"
@@ -546,7 +582,7 @@
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- INTERACTIVE JAVASCRIPT (Photo Preview, Copy Email, Mobile Menu)       -->
+  <!-- INTERACTIVE JAVASCRIPT (Copy Email, Mobile Menu)                     -->
   <!-- ===================================================================== -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -570,33 +606,7 @@
         });
       }
 
-      // 3. Interactive Profile Photo Upload & Live Preview
-      const photoInput = document.getElementById('photo-upload-input');
-      const photoPreview = document.getElementById('profile-preview');
-      const photoNote = document.getElementById('photo-helper-note');
-
-      if (photoInput && photoPreview) {
-        photoInput.addEventListener('change', (event) => {
-          const file = event.target.files && event.target.files[0];
-          if (!file) return;
-
-          const reader = new FileReader();
-          reader.onload = (e) => {
-            photoPreview.src = e.target.result;
-            if (photoNote) {
-              photoNote.innerHTML =
-                'Preview loaded! To make this permanent on Vercel, place <strong class="text-champagne-soft">' +
-                file.name +
-                '</strong> in your folder and set <code class="text-champagne-soft">src="' +
-                file.name +
-                '"</code> in the HTML.';
-            }
-          };
-          reader.readAsDataURL(file);
-        });
-      }
-
-      // 4. Copy Email to Clipboard (Iframe-safe using document.execCommand)
+      // 3. Copy Email to Clipboard (Iframe-safe using document.execCommand)
       const copyBtn = document.getElementById('copy-email-btn');
       const emailText = document.getElementById('email-text');
       const copyLabel = document.getElementById('copy-btn-label');
